@@ -1,0 +1,3 @@
+Welcome to the [webknossos_toolkit](https://github.com/nathantspencer/webknossos_toolkit) wiki!
+
+You might know `.nml` files from your favorite online skeletonizing application: [webKnossos](https://webknossos.brain.mpg.de/spotlight). You might have pockets full of `.zip` files of raw image data from your tracings. On the other hand, you might not know what to do with them. Look no further! This toolkit contains several tools to manipulate and make use of `.nml` and `.zip` files from webKnossos.
